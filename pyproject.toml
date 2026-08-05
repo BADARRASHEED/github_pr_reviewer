@@ -1,0 +1,23 @@
+[project]
+name = "pr-reviewer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Badar Rasheed Butt", email = "badarrasheedbutt@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastmcp>=3.4.5",
+    "mcp[cli]>=1.4.0",
+    "notion-client>=2.3.0",
+    "python-dotenv>=1.0.0",
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+pr-reviewer = "pr_reviewer:main"
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"

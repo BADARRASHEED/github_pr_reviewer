@@ -2,6 +2,10 @@
 
 A lightweight **Model Context Protocol (MCP)** server that connects **Codex** with GitHub and Notion. It allows Codex to fetch pull request changes, review code, and save approved reviews to Notion.
 
+## Architecture Diagram
+
+![GitHub PR Reviewer MCP Server Architecture](assets/architecture.png)
+
 ## Features
 
 - Fetch pull request details and changed files from GitHub

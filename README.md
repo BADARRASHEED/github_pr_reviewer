@@ -96,4 +96,4 @@ __pycache__/
 
 **Badar Rasheed Butt**
 
-AI Engineer
+AI Engineer | Researcher
